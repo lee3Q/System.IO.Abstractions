@@ -1,4 +1,4 @@
-namespace System.IO.Abstractions.TestingHelpers.Tests;
+﻿namespace System.IO.Abstractions.TestingHelpers.Tests;
 
 using System.Collections.Generic;
 using System.Threading.Tasks;
